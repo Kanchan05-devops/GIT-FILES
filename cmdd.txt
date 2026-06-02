@@ -8,3 +8,16 @@ git remote add origin "endurl"
 git push orign master
 git clone "url"
 git pull origin "branch-name"
+
+to share local to remote
+  git add .
+  git commit -m ""
+   if getting error for identity then use below
+    
+git config user.email kanchan006@gmail.com
+git config user.name kanachan
+
+git log
+
+git remote add origin url
+git push https://token@github.com/Kanchan05-devops/GIT-FILES.git master
