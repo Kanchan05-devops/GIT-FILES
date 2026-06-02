@@ -21,3 +21,11 @@ git log
 
 git remote add origin url
 git push https://token@github.com/Kanchan05-devops/GIT-FILES.git master
+
+
+
+
+git branch
+git branch "branch name"
+git checkout "branch name" (switch to other branch)
+
