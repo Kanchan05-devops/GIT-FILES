@@ -1,2 +1,3 @@
 hello git
 doing commad practice
+and using pull cmd (changes updated from remote reps. to local repo.)
